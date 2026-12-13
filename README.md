@@ -40,7 +40,7 @@ Free to use. Works on desktop and phone.
 
 This is a browser interpretation with simulated sound and workflows. It is not official firmware or a complete hardware emulator.
 
-This repository hosts the compiled website and public project information. The application source is not published here.
+This repository holds the public project information and the workflow that builds the website from a private source repository and publishes it to GitHub Pages. The application source is not published here.
 
 ## Related
 
