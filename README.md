@@ -11,7 +11,7 @@ Free to use. Works on desktop and phone.
 ## Features
 
 - **Playable device.** Keys, buttons and encoders respond, with a live device display.
-- **Sequencer and sounds.** Build patterns and shape sounds. Your project stays saved in your browser.
+- **Sequencer and sounds.** Build patterns and shape sounds.
 - **Featured tracks.** Blinding Lights, Children, The Final Countdown, Project Lee, Sandstorm and Sweet Dreams.
 - **Two ways to play a track.** Choose the wrench icon (**Watch build**) to see the track built step by step, or the musical-note icon (**Full song**) to hear it straight through.
 - **Camera views.** Move between the screen, the controls and the hardware details.
