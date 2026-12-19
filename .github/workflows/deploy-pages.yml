@@ -38,7 +38,7 @@ jobs:
           npm run build:sites > /dev/null 2>&1 || { echo "Build failed."; exit 1; }
           tar --dereference --hard-dereference --directory "dist/sites/opxy" -cf "$RUNNER_TEMP/artifact.tar" --exclude=.git .
           echo "Site built."
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-artifact@v4
         with:
           name: github-pages
